@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-emerald: #10b981;
+  --color-neon-violet: #8b5cf6;
+  --color-dark-bg: #0a0a0b;
+  --color-dark-card: #16161a;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-gray-100 font-sans;
+  }
+}
+
+.neon-border {
+  @apply border border-neon-emerald/30 shadow-[0_0_15px_rgba(16,185,129,0.1)];
+}
+
+.neon-text {
+  @apply text-neon-emerald drop-shadow-[0_0_8px_rgba(16,185,129,0.5)];
+}
+
+.neon-button {
+  @apply bg-neon-emerald text-black font-bold py-3 px-6 rounded-xl transition-all hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(16,185,129,0.3)] hover:shadow-[0_0_30px_rgba(16,185,129,0.5)];
+}

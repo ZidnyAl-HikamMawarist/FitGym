@@ -1,0 +1,5 @@
+{
+  "name": "FitQuest - Gamified Fitness",
+  "description": "A gamified fitness application with XP, levels, ranks, and streaks to keep you motivated.",
+  "requestFramePermissions": ["notifications"]
+}
